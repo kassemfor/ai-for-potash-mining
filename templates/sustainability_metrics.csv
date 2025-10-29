@@ -1,0 +1,9 @@
+Date,Metric,Value,Unit,Location
+2024-07-15,WaterUsage,1520,CubicMeters,SiteA
+2024-07-15,CO2Emissions,75.4,Tonnes,SiteA
+2024-07-15,LandReclaimed,2.5,Hectares,Zone1
+2024-07-15,RecycledWaste,15.2,Percent,SiteA
+2024-07-16,WaterUsage,1480,CubicMeters,SiteA
+2024-07-16,CO2Emissions,72.1,Tonnes,SiteA
+2024-07-16,LandReclaimed,2.8,Hectares,Zone1
+2024-07-16,RecycledWaste,16.1,Percent,SiteA
